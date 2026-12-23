@@ -36,4 +36,4 @@ The API and web projects originated from the QuizNova repositories in the [`quiz
 
 ## Assessment links
 
-The security assessment and recorded ZAP evidence are in [`Documentation/`](Documentation/01-security-assessment.md), [`Before/`](Before/README.md), and [`After/`](After/README.md).
+The security assessment and ZAP evidence are in [`Documentation/`](Documentation/01-security-assessment.md), [`Before/`](Before/README.md), and [`After/`](After/README.md). The shared [Google Drive evidence folder](https://drive.google.com/drive/folders/1S9aelaAfbJb3krQmC5UuFQjGWlffYNo0?usp=sharing) contains the Before and After screenshots and the security assessment file.

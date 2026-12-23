@@ -5,6 +5,7 @@
 **النطاق:** نسخ QuizNova المحلية فقط
 
 **مستودع المشروع:** [quiznova-security-project](https://github.com/Mohamed-Aboalnour/quiznova-security-project)
+**مجلد أدلة Drive:** [صور Before وAfter وملف التقييم الأمني](https://drive.google.com/drive/folders/1S9aelaAfbJb3krQmC5UuFQjGWlffYNo0?usp=sharing)
 
 ## 1. وصف النظام ونطاق الاختبار
 
@@ -119,6 +120,7 @@ sqlmap -u "http://192.168.56.1:8081/auth/login" --data='{"email":"admin@quiznova
 - تقريرا After السلبيان محفوظان: `2026-12-23-ZAP-After-Frontend-Passive.html` و`2026-12-23-ZAP-After-API-Passive.html`.
 - مستودع المصدر والتسليم: [quiznova-security-project](https://github.com/Mohamed-Aboalnour/quiznova-security-project).
 - تتضمن مجلدات `Before` و`After` تقارير ZAP وصور نتائج الاختبارات قبل المعالجة وبعدها.
+- مجلد Drive للأدلة: [صور Before وAfter وملف التقييم الأمني](https://drive.google.com/drive/folders/1S9aelaAfbJb3krQmC5UuFQjGWlffYNo0?usp=sharing).
 
 ## 8. سجل التغييرات
 
