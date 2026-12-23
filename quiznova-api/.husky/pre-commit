@@ -1,0 +1,2 @@
+echo "Checking backend formatting..."
+dotnet format QuizNova.slnx --verify-no-changes

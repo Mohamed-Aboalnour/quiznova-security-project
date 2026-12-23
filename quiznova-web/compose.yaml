@@ -1,0 +1,11 @@
+services:
+  web:
+    build:
+      context: .
+      dockerfile: Dockerfile
+      args:
+        CONFIGURATION: development
+    container_name: quiznova-web
+    restart: unless-stopped
+    ports:
+      - '4200:80'

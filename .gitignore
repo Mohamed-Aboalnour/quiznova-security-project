@@ -1,0 +1,22 @@
+# Regenerable dependencies and build output
+**/node_modules/
+**/.angular/
+**/bin/
+**/obj/
+**/dist/
+**/coverage/
+**/TestResults/
+**/.terraform/
+
+# Local-only configuration, credentials, and IDE state
+**/.env
+**/.env.*.local
+**/*.user
+**/*.suo
+**/.vs/
+
+# Terraform state and local plans
+**/terraform.tfstate
+**/terraform.tfstate.*
+**/crash.log
+**/*.tfplan

@@ -1,0 +1,15 @@
+using QuizNova.Application.Features.Admins.DTOs;
+using QuizNova.Application.Features.Users.Mappers;
+using QuizNova.Domain.Entities.Users.Admins;
+
+namespace QuizNova.Application.Features.Admins.Mappers;
+
+public static class AdminMapper
+{
+    public static AdminDto ToAdminDto(this Admin admin)
+    {
+        return new AdminDto(
+            admin.Id,
+            admin.PersonalInformation.ToDto());
+    }
+}

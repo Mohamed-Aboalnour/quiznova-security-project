@@ -1,0 +1,66 @@
+name: CI
+
+on:
+  push:
+    branches: ["main", "develop", "staging"]
+  pull_request:
+    branches: ["main", "develop", "staging"]
+
+
+jobs:
+  build-and-test:
+    name: Frontend Build, Test & Quality
+    runs-on: ubuntu-26.04
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: "npm"
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Lint TypeScript & Templates
+        run: npm run lint
+
+      - name: Check Formatting
+        run: npm run format:check
+
+      - name: Lint CSS
+        run: npm run lint:css
+
+      - name: Build
+        run: npm run build
+
+      - name: Test with Coverage
+        run: npm run test:coverage
+
+      - name: Generate Coverage Report
+        uses: danielpalme/ReportGenerator-GitHub-Action@5.6.1
+        if: always() && hashFiles('coverage/**/lcov.info') != ''
+        with:
+          reports: "coverage/**/lcov.info"
+          targetdir: "coverage/Report"
+          reporttypes: "MarkdownSummaryGithub"
+          title: "Frontend Coverage"
+
+      - name: Publish Coverage to GitHub Step Summary
+        if: always() && hashFiles('coverage/Report/SummaryGithub.md') != ''
+        run: |
+          REPORT="coverage/Report/SummaryGithub.md"
+          if [ -f "$REPORT" ]; then
+            cat "$REPORT" >> $GITHUB_STEP_SUMMARY
+          fi
+
+      - name: Upload Coverage to Codecov
+        uses: codecov/codecov-action@v5
+        if: hashFiles('coverage/**/lcov.info') != ''
+        with:
+          files: coverage/**/lcov.info
+          flags: frontend
+          token: ${{ secrets.CODECOV_TOKEN }}
+          fail_ci_if_error: false
