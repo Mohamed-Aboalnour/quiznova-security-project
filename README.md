@@ -32,8 +32,8 @@ The saved security evidence is from the local development environment. It is not
 
 ## Source and attribution
 
-The API and web projects originated from the QuizNova repositories in the [`quiz-nova` GitHub organization](https://github.com/quiz-nova). Their original README and license files are retained in each project folder. Security-assessment changes and evidence are documented in this submission.
+The API and web projects originated from the QuizNova repositories in the [`quiz-nova` GitHub organization](https://github.com/quiz-nova). Their original README and license files are retained in each project folder. Security-assessment changes and evidence are documented in this submission. This consolidated submission is hosted at [Mohamed-Aboalnour/quiznova-security-project](https://github.com/Mohamed-Aboalnour/quiznova-security-project).
 
-## Remaining submission items
+## Assessment links
 
-The written assessment and scan evidence are included. Add the required presentation and recorded demonstration video, if requested by the course brief, before treating the course package as complete.
+The security assessment and recorded ZAP evidence are in [`Documentation/`](Documentation/01-security-assessment.md), [`Before/`](Before/README.md), and [`After/`](After/README.md).
